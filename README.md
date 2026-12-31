@@ -2,7 +2,7 @@
 
 A data engineering project that takes raw e-commerce events through bronze, silver and gold layers on Databricks, then reconciles orders against payments to find exceptions.
 
-> **Status: in progress.** Phase 0 (setup). Anything not ticked below is planned, not built.
+> **Status: in progress.** Phase 0 (setup) is done, Phase 1 is next. Anything not ticked below is planned, not built.
 
 ## The problem
 
@@ -54,7 +54,7 @@ Databricks Free Edition, PySpark, Spark SQL, Delta Lake, Python.
 
 ## Progress
 
-- [ ] Phase 0: setup
+- [x] Phase 0: setup.
 - [ ] Phase 1: explore the data with PySpark and SQL
 - [ ] Phase 2: bronze layer
 - [ ] Phase 3: synthetic data generator
