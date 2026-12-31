@@ -1,0 +1,30 @@
+# Data: never commit raw or generated data
+data/
+*.csv
+*.csv.gz
+*.json.gz
+*.parquet
+*.zip
+
+# Secrets
+.env
+.env.*
+*.token
+*.pem
+.databrickscfg
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Databricks CLI
+.databricks/
+
+# Editor / OS
+.vscode/
+.DS_Store
+desktop.ini
+Thumbs.db
